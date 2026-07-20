@@ -18,7 +18,7 @@ const defaultCommentList: CommentItem[] = [
     id: 1,
     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Jack',
     userName: 'jack',
-    content: '这是一条评论回复',
+    content: '这是一条评论回复hhhh',
     time: '2023-11-11',
     likes: 100,
   },
@@ -148,7 +148,7 @@ function App() {
             <div className="comment-content">{item.content}</div>
             <div className="comment-footer">
               <span className="comment-time">{item.time}</span>
-              <span className="comment-likes">点赞数:{item.likes}</span>
+              <span className="comment-likes">点赞数fgfff:{item.likes}</span>
               <span className="comment-delete">删除</span>
             </div>
           </div>
